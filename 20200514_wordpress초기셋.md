@@ -1,3 +1,4 @@
+<pre>
 1.http://localhost/wordpressTester/wp-admin/setup-config.php
 맨처음 셋팅후 보이는 부분 
 언어 선택을 함 -한국어로 함
@@ -114,4 +115,4 @@ OR
 사용자명	admin
 암호 선택하신 비밀번호입니다.
 
-
+</pre>

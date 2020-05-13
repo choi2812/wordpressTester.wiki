@@ -27,37 +27,37 @@ http://localhost/wordpressTester/<br>
 > 라이브에서도 이런 경우 자연스런 현상으로 신경쓰지 않아도 되는 지 궁금합니다.<br>
 
 
------------------------++++++++++++-----------------------------
-초기 상태에서 확인하고 싶었던 것들을 확인함
+-----------------------++++++++++++-----------------------------<br>
+초기 상태에서 확인하고 싶었던 것들을 확인함<br>
 
-1.데이터 베이스 상태(나는 마리아 디비 사용중 )
-**워드프레스 레퍼런스를 봤다.. 워드프레스 버전마다 테이블 ER이 조금씩 다르다 
-현재 사용 워드 프레스는 wordpress-5.4.1임으로 이에 맞춘 테이블이 제공된다.
-[워드프레스 오늘 확인한 데이터 공문](https://codex.wordpress.org/ko:%ED%95%9C%EA%B5%AD%EC%96%B4)
+1.데이터 베이스 상태(나는 마리아 디비 사용중 )<br>
+**워드프레스 레퍼런스를 봤다.. 워드프레스 버전마다 테이블 ER이 조금씩 다르다 <br>
+현재 사용 워드 프레스는 wordpress-5.4.1임으로 이에 맞춘 테이블이 제공된다.<br>
+[워드프레스 오늘 확인한 데이터 공문](https://codex.wordpress.org/ko:%ED%95%9C%EA%B5%AD%EC%96%B4)<br>
 설명은 공문을 찾아서 봐달라..
 
-wordpresstester ->데이터 베이스 이름 (초기 설정은 내가 했다.)
+wordpresstester ->데이터 베이스 이름 (초기 설정은 내가 했다.)<br>
 
-이하,데이터베이스 초기 목록
-이하 참고할 것. 공문을 확인하자.
-https://codex.wordpress.org/ko:%ED%95%9C%EA%B5%AD%EC%96%B4
+이하,데이터베이스 초기 목록<br>
+이하 참고할 것. 공문을 확인하자.<br>
+https://codex.wordpress.org/ko:%ED%95%9C%EA%B5%AD%EC%96%B4<br>
 
-데이터 베이스 이름|행|종류|데이터정렬방식|크기|-
-|wp_commentmeta|0|InnoDB|utf8mb4_unicode_ci|48.0 KB|-
-|wp_comments|1|InnoDB|utf8mb4_unicode_ci|96.0 KB|-
-|wp_links|0|InnoDB|utf8mb4_unicode_ci|32.0 KB|-
-|wp_options|137|InnoDB|utf8mb4_unicode_ci|224.0 KB|-
-|wp_postmeta|2|InnoDB|utf8mb4_unicode_ci|48.0 KB|-
-|wp_posts|4|InnoDB|utf8mb4_unicode_ci|80.0 KB|-
-|wp_termmeta|0|InnoDB|utf8mb4_unicode_ci|48.0 KB|-
-|wp_terms|1|InnoDB|utf8mb4_unicode_ci|48.0 KB|-
-|wp_term_relationships|1|InnoDB|utf8mb4_unicode_ci|32.0 KB|-
-|wp_term_taxonomy|1|InnoDB|utf8mb4_unicode_ci|48.0 KB|-
-|wp_usermeta|17|InnoDB|utf8mb4_unicode_ci|48.0 KB|-
-|wp_users|1|InnoDB|utf8mb4_unicode_ci|48.0 KB|-
+ | 데이터 베이스 이름 | 행 | 종류 | 데이터정렬방식 | 크기 | <br>
+ ---|:---:|---:---|:---:<br>
+ | wp_commentmeta | 0 | InnoDB | utf8mb4_unicode_ci | 48.0 KB | <br>
+ | wp_comments | 1 | InnoDB | utf8mb4_unicode_ci | 96.0 KB | <br>
+ | wp_links | 0 | InnoDB | utf8mb4_unicode_ci | 32.0 KB | <br>
+ | wp_options | 137 | InnoDB | utf8mb4_unicode_ci | 224.0 KB | <br>
+ | wp_postmeta | 2 | InnoDB | utf8mb4_unicode_ci | 48.0 KB | <br>
+ | wp_posts | 4 | InnoDB | utf8mb4_unicode_ci | 80.0 KB | <br>
+ | wp_termmeta | 0 | InnoDB | utf8mb4_unicode_ci | 48.0 KB | <br>
+ | wp_terms | 1 | InnoDB | utf8mb4_unicode_ci | 48.0 KB | <br>
+ | wp_term_relationships | 1 | InnoDB | utf8mb4_unicode_ci | 32.0 KB | <br>
+ | wp_term_taxonomy | 1 | InnoDB | utf8mb4_unicode_ci | 48.0 KB | <br>
+ | wp_usermeta | 17 | InnoDB | utf8mb4_unicode_ci | 48.0 KB | <br>
+ | wp_users | 1 | InnoDB | utf8mb4_unicode_ci | 48.0 KB | <br>
 
-
------------------------++++++++++++-----------------------------
+-----------------------++++++++++++-----------------------------<br>
 
 
 
